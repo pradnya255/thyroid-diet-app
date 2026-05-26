@@ -1,0 +1,14 @@
+{
+  "name": "thyroid-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Thyroid Diet Recommendations",
+  "main": "mcp-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.4"
+  }
+}
